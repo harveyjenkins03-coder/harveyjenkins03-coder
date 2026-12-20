@@ -1,62 +1,60 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-  <img alt="Harvey Jenkins. Local AI systems and the guardrails around them." src="assets/hero-light.svg" width="100%">
+  <img alt="Harvey Jenkins — Systems and security engineering: fail-closed infrastructure" src="assets/hero-light.svg" width="100%">
 </picture>
 
-I grew up tinkering with computers, hardware and security, and I learn best by building real systems end to end, then measuring them on my own machine. Right now that's a local-first AI workstation, guardrails that keep coding agents in bounds, and [Errastra](https://errastra.com), a co-op game on its own Rust engine.
+Systems and security engineer based in the **United Kingdom**, building fail-closed infrastructure across **Python, Rust, and TypeScript**—focused on AI agent security boundaries, cryptographic edge services, and deterministic low-level systems.
 
-<p align="center">
-<a href="https://github.com/harveyjenkins03-coder/mcp-secret-broker"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-security-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-security-light.svg"><img alt="Pentesting and AI guardrails. An automated pentest pipeline for authorised testing, with phase gates, per-target rate limits and a kill switch. Then a fail-closed scope guard, a key broker for agents and a git leak scanner." src="assets/card-security-light.svg" width="412"></picture></a> <a href="https://github.com/harveyjenkins03-coder/aegis-notes"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-model-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-model-light.svg"><img alt="Local AI and model pipelines. A local-first AI workstation on llama.cpp and Vulkan, with retrieval, a reranker and evaluations gated by provenance. Lab notes on GPU runs and a blind-tested style LoRA, including what failed." src="assets/card-model-light.svg" width="412"></picture></a><br>
-<a href="https://github.com/harveyjenkins03-coder/agent-workflow"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-agents-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-agents-light.svg"><img alt="Agents and 4D orchestration. Replayable agent plans and an SQLite FTS5 memory with trust levels, standard library only. A dated note covers a month of how I actually run agents, mistakes included." src="assets/card-agents-light.svg" width="412"></picture></a> <a href="https://github.com/harveyjenkins03-coder/errastra-engine-notes"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-layers-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/card-layers-light.svg"><img alt="OS layer, systems and desktop. A 60 Hz fixed-point Rust engine that gives the same world, bit for bit, on Windows and Linux. Around it sit a Tauri desktop hub and an OS-layer design for the workstation." src="assets/card-layers-light.svg" width="412"></picture></a>
-</p>
+---
 
-<p><a href="https://github.com/harveyjenkins03-coder/agent-workflow/blob/main/docs/workflow-telemetry-2026-11.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/telemetry-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/telemetry-light.svg"><img alt="A month of agent work, from Claude Code's /insights report for 27 October to 26 November 2026: 107 sessions analysed of 212, 382 commits, 350 subagents started, 66 sessions run in parallel. File activity by language: Python 1,691, Markdown 1,312, Rust 775, TypeScript 230. How I work: I learn by building real things and measuring them. Agents write most of the code; the specs and the merge stay mine. When something breaks, I add a test or a hook so it cannot come back quietly. I date every benchmark and say what each tool does not stop." src="assets/telemetry-light.svg" width="100%"></picture></a></p>
+## Featured Open-Source Code
 
-Claude Code's `/insights` report for 27 October to 26 November 2026 counted 382 commits and 350 subagent runs in my sessions. [The dated note](https://github.com/harveyjenkins03-coder/agent-workflow/blob/main/docs/workflow-telemetry-2026-11.md) says what those counts cover and what went wrong along the way.
+Every repository below is MIT-licensed, documented with its threat model or invariants, and verified in GitHub Actions CI.
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/4d-loop-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="assets/4d-loop-light.svg">
-  <img alt="How I build, the 4D loop. Delegation: I decide what agents may touch; they get a brief, short leases and hooks. Description: I write the plan, rules and checks; agents write the code and the tests. Discernment: tests, benchmarks and a second review run, then I decide. Diligence: I approve and date every number; agents pass every gate before anything merges. Then back to delegation for the next change." src="assets/4d-loop-light.svg" width="100%">
-</picture>
+### AI Security & Defensive Tooling (Python)
 
-## Proof
+| Repository | What it solves | Verification |
+|---|---|---|
+| [**mcp-secret-broker**](https://github.com/harveyjenkins03-coder/mcp-secret-broker) | Lets AI agents call authenticated APIs without ever seeing raw keys—short-lived leases, signed state, reply redaction, and Windows DPAPI storage | 76 tests · CI |
+| [**scope-guard**](https://github.com/harveyjenkins03-coder/scope-guard) | Fail-closed target scope evaluator for authorised security testing, hardened against URL parsing, IPv6/CIDR, and host-confusion bypasses | Per-bypass-class suite · CI |
+| [**agent-workflow**](https://github.com/harveyjenkins03-coder/agent-workflow) | Zero-dependency replayable agent plans, trust-gated SQLite FTS5 memory with prompt-injection screening, and execution profile gates | 131 tests · stdlib only · CI |
+| [**portfolio-shield**](https://github.com/harveyjenkins03-coder/portfolio-shield) | Scans every object in git history for leaked secrets and private identifiers, with pre-commit and pre-push enforcement hooks | Full object-graph scanner · CI |
 
-| Repository | What it shows |
-|---|---|
-| [mcp‑secret‑broker](https://github.com/harveyjenkins03-coder/mcp-secret-broker) | Agents use API keys they never see: leases, signed state, a reply censor, 76 tests |
-| [aegis‑notes](https://github.com/harveyjenkins03-coder/aegis-notes) | A local-first AI workstation and its OS-layer design: 52 to 56 tok/s decode on a 12 GB consumer GPU, 443 tests |
-| [agent‑workflow](https://github.com/harveyjenkins03-coder/agent-workflow) | Replayable agent plans and a gated memory: 131 tests, no runtime dependencies |
-| [scope‑guard](https://github.com/harveyjenkins03-coder/scope-guard) | Is this target in the engagement's scope? Fails closed, with a test per bypass class |
-| [pentest‑pipeline‑notes](https://github.com/harveyjenkins03-coder/pentest-pipeline-notes) | An automated pentest pipeline for authorised testing: stages, safety controls and why I archived it |
-| [portfolio‑shield](https://github.com/harveyjenkins03-coder/portfolio-shield) | A leak scanner that reads every git object, with commit and push hooks |
-| [errastra‑engine‑notes](https://github.com/harveyjenkins03-coder/errastra-engine-notes) | Deterministic 60 Hz Rust: server tick p99 of 361 to 372 µs against an 8 ms budget |
-| [lab‑notes](https://github.com/harveyjenkins03-coder/lab-notes) | Measured experiments, failures included: a LoRA blind test, GPU runs, local model tuning |
-| [errastra‑hub‑notes](https://github.com/harveyjenkins03-coder/errastra-hub-notes) | A Tauri 2 and Svelte 5 desktop hub at 7.9 MB private memory in the tray |
-| [web‑studio‑plugin](https://github.com/harveyjenkins03-coder/web-studio-plugin) | A Claude Code plugin that takes a website through five reviewed design steps |
+### Edge Security & WebCrypto (TypeScript)
 
-Each repository explains how its numbers were measured.
+| Repository | What it solves | Verification |
+|---|---|---|
+| [**edge-trust-kit**](https://github.com/harveyjenkins03-coder/edge-trust-kit) | Zero-runtime-dependency TypeScript primitives for Cloudflare Workers & WebCrypto: Ed25519-signed feeds with pinned-key preflight and monotonic last-known-good KV guards, plus cookie-free bot/Fetch-Metadata request classification and HTTPS-only redirect policies | 20 tests · strict TS 5.9 · CI |
 
-<details>
-<summary>How I work, and where AI fits</summary>
+### Deterministic Systems & IPC (Rust)
 
-I chose hard, real problems on purpose, because they show me quickly where my understanding is wrong. I work in the 4D loop from Anthropic's AI Fluency course.
+| Repository | What it solves | Verification |
+|---|---|---|
+| [**det-sim-core**](https://github.com/harveyjenkins03-coder/det-sim-core) | Zero-dependency `#![forbid(unsafe_code)]` deterministic simulation primitives: Q32.32 fixed-point math (`i128` widening, integer Newton-Raphson `sqrt`), PCG32 PRNG, pure-Rust FIPS 180-4 SHA-256 state digests, rollback snapshot ring, and exact-tick replay desync detection | Cross-OS golden SHA-256 · Linux & Windows CI |
+| [**shm-ring-ipc**](https://github.com/harveyjenkins03-coder/shm-ring-ipc) | Lock-free, seqlock-protected shared-memory ring buffer IPC eliminating torn reads via per-slot atomic generation counters, IEEE CRC-32 frame integrity checks, fail-closed header validation, and explicit consumer lag recovery | 25k-frame concurrent stress test & OS shmem · Linux & Windows CI |
 
-- **Learning.** If I can benchmark something on my own hardware, I don't guess. Failed runs stay in my lab notes next to the ones that worked.
-- **Ownership.** Claude Code agents write most of the code, inside hooks and tests. I write the specs and security boundaries, make the trade-offs and do the final check before anything merges.
-- **Mistakes.** When a review found a bypass in my shell guard, the fix started as a failing test. When agents kept breaking files through the Windows shell, I added a hook that refuses those edits.
-- **Limits.** Each repository says which parts were mine and which the AI's, and what its tools do not stop. Benchmarks carry a date, and anything not built yet is labelled as a plan.
+---
 
-Timings come from one desktop PC (Ryzen 9 5900X, Radeon RX 7700 XT, Windows 11 with WSL2 and Hyper-V); the lab notes also use a rented graphics card and say so.
+## Architecture Case Studies & Benchmarks
 
-</details>
+For private systems whose source code is not public, dated design notes, threat models, and hardware benchmarks live in [**architecture-notes**](https://github.com/harveyjenkins03-coder/architecture-notes):
 
-<details>
-<summary>Security work: what I publish and what stays private</summary>
+- **Local-first AI workstation ([`aegis-workstation`](https://github.com/harveyjenkins03-coder/architecture-notes/blob/main/aegis-workstation/README.md)):** Loopback-only FastAPI + `llama.cpp` Vulkan control plane, Argon2id/AES-256-GCM vault, hash-pinned offline wheelhouse supply chain, staged self-updates with automatic rollback (443 tests).
+- **Deterministic 60 Hz Rust simulation ([`deterministic-rust-engine`](https://github.com/harveyjenkins03-coder/architecture-notes/blob/main/deterministic-rust-engine/README.md)):** Unified authoritative server loop, client prediction & reconciliation, 361–372 µs p99 tick at 100 entities, bit-identical Windows/Linux state dumps, and 16 fuzz targets.
+- **Desktop control hub ([`tauri-desktop-hub`](https://github.com/harveyjenkins03-coder/architecture-notes/blob/main/tauri-desktop-hub/README.md)):** Read-first Rust, Tauri 2, and Svelte 5 tray app (7.9 MB private memory) with one audited write path.
+- **Security automation & hardware lab ([`pentest-pipeline`](https://github.com/harveyjenkins03-coder/architecture-notes/blob/main/pentest-pipeline/README.md), [`lab-benchmarks`](https://github.com/harveyjenkins03-coder/architecture-notes/blob/main/lab-benchmarks/README.md)):** Safety controls, post-mortems, and dated local vs. cloud GPU benchmarks—including failed runs.
 
-I publish architecture, defensive methods and threat models. My testing has been on my own lab machines and isolated networks, and in bug-bounty programmes strictly under their published rules. I never publish targets, programmes, findings, exploit code, payloads or captured data, and offensive testing belongs only inside a scope its owner has authorised.
+---
 
-</details>
+## How I Engineer
 
-[hello@errastra.com](mailto:hello@errastra.com) · [errastra.com](https://errastra.com)
+- **Fail-closed by default:** Unpinned keys, missing isolation gates, out-of-scope targets, or corrupt headers refuse execution rather than silently degrading.
+- **Verifiable boundaries:** Every claimed invariant is backed by automated tests, strict static analysis (`clippy -D warnings`, strict TypeScript, `ruff`/`pytest`), and cross-OS CI where determinism matters.
+- **Honest measurement:** Benchmarks carry dates and hardware specs; tools state clearly what they do *not* protect against.
+- **Responsible security work:** Defensive architecture, threat models, and lab-only testing under explicit authorisation. No exploit payloads, targets, or private findings are ever published.
+
+---
+
+**Open to roles in AI Security, Security Engineering, Systems / Backend, and Edge Infrastructure (UK / Remote).**  
+[harveyjenkins03@gmail.com](mailto:harveyjenkins03@gmail.com)
