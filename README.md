@@ -57,4 +57,4 @@ For private systems whose source code is not public, dated design notes, threat 
 ---
 
 **Open to roles in AI Security, Security Engineering, Systems / Backend, and Edge Infrastructure (UK / Remote).**  
-[harveyjenkins03@gmail.com](mailto:harveyjenkins03@gmail.com)
+[harveyjenkins03@gmail.com](mailto:harveyjenkins03@gmail.com) · [LinkedIn](https://www.linkedin.com/in/harvey-jenkins-b680a6185/)
