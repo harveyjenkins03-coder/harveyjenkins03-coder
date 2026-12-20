@@ -1,1 +1,122 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" width="1200" height="340" role="img" aria-labelledby="t d" font-family="ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif"><title id="t">Harvey Jenkins</title><desc id="d">Harvey Jenkins. Systems and security engineering: AI agent guardrails, edge cryptography, and deterministic Rust systems.</desc><defs><linearGradient id="hf" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f6f8fa"/><stop offset="1" stop-color="#ffffff"/></linearGradient><linearGradient id="hs" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8c959f" stop-opacity="0"/><stop offset="0.5" stop-color="#8c959f" stop-opacity="0.35"/><stop offset="1" stop-color="#8c959f" stop-opacity="0"/></linearGradient><radialGradient id="hg" cx="12%" cy="0%" r="75%"><stop offset="0" stop-color="#9a6700" stop-opacity="0.13"/><stop offset="1" stop-color="#9a6700" stop-opacity="0"/></radialGradient><radialGradient id="core" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#9a6700" stop-opacity="0.32"/><stop offset="1" stop-color="#9a6700" stop-opacity="0"/></radialGradient><pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28,0 V28 M0,28 H28" stroke="#eaeef2" stroke-width="1" fill="none"/></pattern><linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop offset="0.5" stop-color="#fff" stop-opacity="0"/><stop offset="0.8" stop-color="#fff" stop-opacity="1"/></linearGradient><mask id="m"><rect width="1200" height="340" fill="url(#fade)"/></mask></defs><rect width="1200" height="340" fill="#ffffff"/><rect x="0.5" y="0.5" width="1199" height="339" rx="18" fill="url(#hf)" stroke="#d0d7de"/><path d="M18.5,1.25 H1181.5" stroke="url(#hs)" stroke-width="1.5"/><rect x="0.5" y="0.5" width="1199" height="339" rx="18" fill="url(#hg)"/><rect x="1" y="1" width="1198" height="338" rx="18" fill="url(#grid)" mask="url(#m)"/><rect x="64" y="100" width="6" height="62" rx="3" fill="#9a6700"/><text x="90" y="152" font-size="62" font-weight="700" fill="#1f2328" text-anchor="start">Harvey Jenkins</text><text x="92" y="206" font-size="26" font-weight="400" fill="#424a53" text-anchor="start">Systems &amp; security engineering · fail-closed infrastructure</text><text x="92" y="256" font-size="17" font-weight="400" fill="#59636e" text-anchor="start" font-family="ui-monospace, 'SF Mono', 'Cascadia Mono', Consolas, monospace">python  ·  rust  ·  typescript  ·  edge crypto  ·  mcp  ·  linux</text><circle cx="985" cy="170" r="136" fill="none" stroke="#d0d7de" stroke-width="1"/><circle cx="985" cy="170" r="100" fill="none" stroke="#d0d7de" stroke-width="1.5" stroke-dasharray="2 7"/><circle cx="985" cy="170" r="70" fill="url(#core)"/><path d="M985,170 L985,70" stroke="#d0d7de" stroke-width="2"/><path d="M985,170 L1085,170" stroke="#d0d7de" stroke-width="2"/><path d="M985,170 L985,270" stroke="#d0d7de" stroke-width="2"/><path d="M985,170 L885,170" stroke="#d0d7de" stroke-width="2"/><circle cx="985" cy="70" r="34" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/><path d="M985,53.6 L998.12,59.34 V70.82 C998.12,79.84 991.56,84.76 985,88.04 C978.44,84.76 971.88,79.84 971.88,70.82 V59.34 Z" fill="none" stroke="#1f2328" stroke-width="2.296" stroke-linejoin="round"/><circle cx="985" cy="69.18" r="3.116" fill="#1f2328"/><path d="M985,71.64 V77.38" stroke="#1f2328" stroke-width="2.624" stroke-linecap="round"/><circle cx="1085" cy="170" r="34" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/><rect x="1072.7" y="157.7" width="24.6" height="24.6" rx="4.1" fill="none" stroke="#0a7c86" stroke-width="2.296"/><path d="M1079.26,152.78 V157.7 M1079.26,182.3 V187.22 M1067.78,164.26 H1072.7 M1097.3,164.26 H1102.22 M1085,152.78 V157.7 M1085,182.3 V187.22 M1067.78,170 H1072.7 M1097.3,170 H1102.22 M1090.74,152.78 V157.7 M1090.74,182.3 V187.22 M1067.78,175.74 H1072.7 M1097.3,175.74 H1102.22 " stroke="#0a7c86" stroke-width="1.968" stroke-linecap="round"/><rect x="1080.08" y="165.08" width="9.84" height="9.84" rx="1.64" fill="#0a7c86"/><circle cx="985" cy="270" r="34" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/><path d="M985,268.36 L1001.4,276.56 L985,284.76 L968.6,276.56 Z" fill="none" stroke="#1f2328" stroke-width="2.132" stroke-linejoin="round"/><path d="M985,261.8 L1001.4,270 L985,278.2 L968.6,270 Z" fill="none" stroke="#1f2328" stroke-width="2.132" stroke-linejoin="round"/><path d="M985,255.24 L1001.4,263.44 L985,271.64 L968.6,263.44 Z" fill="#1f2328" stroke="#1f2328" stroke-width="2.132" stroke-linejoin="round"/><circle cx="885" cy="170" r="34" fill="#ffffff" stroke="#d0d7de" stroke-width="1.5"/><path d="M885,156.88 L871.88,179.84 L898.12,179.84 Z" fill="none" stroke="#0a7c86" stroke-width="2.132" stroke-linejoin="round"/><circle cx="885" cy="156.88" r="5.33" fill="#0a7c86"/><circle cx="871.88" cy="179.84" r="5.33" fill="#0a7c86"/><circle cx="898.12" cy="179.84" r="5.33" fill="#0a7c86"/><circle cx="985" cy="170" r="22" fill="#9a6700"/><circle cx="985" cy="170" r="8" fill="#ffffff"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" width="1200" height="320" role="img" aria-labelledby="t d" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title id="t">Harvey Jenkins — Systems &amp; Security Engineer</title>
+  <desc id="d">Harvey Jenkins. Fail-closed infrastructure, AI guardrails, and deterministic systems in Python, Rust, and TypeScript.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="60%" stop-color="#ffffff"/>
+      <stop offset="100%" stop-color="#f6f8fa"/>
+    </linearGradient>
+    <linearGradient id="topEdge" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#9a6700" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#9a6700" stop-opacity="0.35"/>
+      <stop offset="65%" stop-color="#0f766e" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#0f766e" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="amberGlow" cx="980" cy="152" r="150" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#b45309" stop-opacity="0.14"/>
+      <stop offset="55%" stop-color="#b45309" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#b45309" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cornerGlow" cx="120" cy="30" r="340" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#0284c7" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24,0 V24 M0,24 H24" stroke="#e2e8f0" stroke-width="0.85" fill="none"/>
+    </pattern>
+    <linearGradient id="gridFade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="48%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="76%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.55"/>
+    </linearGradient>
+    <mask id="gridMask">
+      <rect width="1200" height="320" fill="url(#gridFade)"/>
+    </mask>
+  </defs>
+
+  <!-- Outer canvas and card -->
+  <rect width="1200" height="320" fill="#ffffff"/>
+  <rect x="0.5" y="0.5" width="1199" height="319" rx="16" fill="url(#bg)" stroke="#d0d7de" stroke-width="1"/>
+  <rect x="1" y="1" width="1198" height="318" rx="15.5" fill="url(#cornerGlow)"/>
+  <rect x="1" y="1" width="1198" height="318" rx="15.5" fill="url(#grid)" mask="url(#gridMask)"/>
+  <path d="M24,1.25 H1176" stroke="url(#topEdge)" stroke-width="1.5"/>
+
+  <!-- Left vertical accent bar -->
+  <rect x="44" y="62" width="4" height="196" rx="2" fill="#9a6700"/>
+
+  <!-- Eyebrow -->
+  <circle cx="72" cy="73" r="4" fill="#0f766e"/>
+  <circle cx="72" cy="73" r="8" fill="#0f766e" fill-opacity="0.16"/>
+  <text x="90" y="77" font-size="12.5" font-weight="600" letter-spacing="1.6" fill="#57606a" font-family="ui-monospace, 'SF Mono', 'Cascadia Mono', Consolas, monospace">UNITED KINGDOM  ·  SYSTEMS &amp; SECURITY ENGINEERING</text>
+
+  <!-- Primary title & subtitle -->
+  <text x="66" y="146" font-size="58" font-weight="700" letter-spacing="-1.2" fill="#1f2328">Harvey Jenkins</text>
+  <text x="68" y="188" font-size="21" font-weight="400" fill="#424a53">Fail-closed infrastructure, AI guardrails &amp; deterministic systems.</text>
+
+  <!-- Domain stack pills -->
+  <g font-family="ui-monospace, 'SF Mono', 'Cascadia Mono', Consolas, monospace" font-size="13" font-weight="500">
+    <rect x="68" y="220" width="182" height="34" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+    <circle cx="86" cy="237" r="4" fill="#0284c7"/>
+    <text x="99" y="241" fill="#24292f">Python · Security</text>
+
+    <rect x="262" y="220" width="166" height="34" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+    <circle cx="280" cy="237" r="4" fill="#b45309"/>
+    <text x="293" y="241" fill="#24292f">Rust · Systems</text>
+
+    <rect x="440" y="220" width="184" height="34" rx="8" fill="#ffffff" stroke="#d0d7de" stroke-width="1"/>
+    <circle cx="458" cy="237" r="4" fill="#0f766e"/>
+    <text x="471" y="241" fill="#24292f">TypeScript · Edge</text>
+  </g>
+
+  <!-- Right architectural schematic: Fail-Closed Boundary & Core -->
+  <g>
+    <circle cx="980" cy="152" r="146" fill="url(#amberGlow)"/>
+
+    <!-- Concentric boundary rings -->
+    <circle cx="980" cy="152" r="112" fill="none" stroke="#cbd5e1" stroke-width="1.25" stroke-dasharray="3 6"/>
+    <circle cx="980" cy="152" r="74" fill="none" stroke="#dbe2ea" stroke-width="1"/>
+
+    <!-- Cardinal precision ticks -->
+    <g stroke="#94a3b8" stroke-width="1.25" stroke-linecap="round">
+      <line x1="980" y1="30" x2="980" y2="38"/>
+      <line x1="980" y1="266" x2="980" y2="274"/>
+      <line x1="858" y1="152" x2="866" y2="152"/>
+      <line x1="1094" y1="152" x2="1102" y2="152"/>
+    </g>
+
+    <!-- Signal buses from core to three boundary nodes -->
+    <g stroke="#cbd5e1" stroke-width="1.75">
+      <line x1="980" y1="112" x2="980" y2="66"/>
+      <line x1="946" y1="172" x2="904" y2="196"/>
+      <line x1="1014" y1="172" x2="1056" y2="196"/>
+    </g>
+
+    <!-- Central hexagonal deterministic core -->
+    <polygon points="980,112 1014.6,132 1014.6,172 980,192 945.4,172 945.4,132" fill="#ffffff" stroke="#9a6700" stroke-width="1.8" stroke-linejoin="round"/>
+    <polygon points="980,122 1006,137 1006,167 980,182 954,167 954,137" fill="none" stroke="#9a6700" stroke-opacity="0.3" stroke-width="1"/>
+    <circle cx="980" cy="152" r="13" fill="#9a6700"/>
+    <circle cx="980" cy="152" r="5" fill="#ffffff"/>
+
+    <!-- Top node: Guardrails / Shield -->
+    <circle cx="980" cy="44" r="22" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+    <path d="M980,32.5 L989.5,36.6 V44.8 C989.5,51.2 984.9,54.8 980,57 C975.1,54.8 970.5,51.2 970.5,44.8 V36.6 Z" fill="none" stroke="#1f2328" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M976.5,44.6 L979.2,47.3 L984.2,41.8" fill="none" stroke="#0f766e" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="1011" y="48" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#57606a" font-family="ui-monospace, 'SF Mono', Consolas, monospace">GUARD</text>
+
+    <!-- Bottom-left node: Edge Cryptography / Key -->
+    <circle cx="883" cy="208" r="22" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+    <circle cx="878.5" cy="205.5" r="5.2" fill="none" stroke="#0284c7" stroke-width="1.8"/>
+    <path d="M882.8,208.5 L892,214.5 M888.5,212.2 L886.2,215.5 M891.5,214.2 L889.2,217.5" fill="none" stroke="#0284c7" stroke-width="1.8" stroke-linecap="round"/>
+    <text x="883" y="246" text-anchor="middle" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#57606a" font-family="ui-monospace, 'SF Mono', Consolas, monospace">ED25519</text>
+
+    <!-- Bottom-right node: Deterministic Ring / IPC -->
+    <circle cx="1077" cy="208" r="22" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.4"/>
+    <circle cx="1077" cy="208" r="9.5" fill="none" stroke="#b45309" stroke-width="1.8" stroke-dasharray="15 4.5"/>
+    <circle cx="1077" cy="208" r="3.2" fill="#1f2328"/>
+    <text x="1077" y="246" text-anchor="middle" font-size="10.5" font-weight="600" letter-spacing="1.2" fill="#57606a" font-family="ui-monospace, 'SF Mono', Consolas, monospace">IPC · 60HZ</text>
+
+    <!-- Bottom-right micro stamp -->
+    <text x="1156" y="294" text-anchor="end" font-size="10.5" letter-spacing="1.4" fill="#8c959f" font-family="ui-monospace, 'SF Mono', Consolas, monospace">FAIL-CLOSED  ·  VERIFY BEFORE TRUST</text>
+  </g>
+</svg>
